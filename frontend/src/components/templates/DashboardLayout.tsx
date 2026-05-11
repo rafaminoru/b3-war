@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ReactNode } from "react";
 import { BarChart2, Crosshair, Home } from "lucide-react";
+import { ShutdownButton } from "@/components/atoms/ShutdownButton";
 
 interface DashboardLayoutProps {
   children: ReactNode;
@@ -32,8 +33,11 @@ export function DashboardLayout({ children }: DashboardLayoutProps) {
               </Link>
             ))}
           </nav>
-          <div className="ml-auto text-xs text-gray-400">
-            Dados: B3 via Yahoo Finance · Conflito Israel × Irã 2025-26
+          <div className="ml-auto flex items-center gap-3">
+            <span className="text-xs text-gray-400 hidden md:block">
+              B3 via Yahoo Finance · Israel × Irã 2025-26
+            </span>
+            <ShutdownButton />
           </div>
         </div>
       </header>
